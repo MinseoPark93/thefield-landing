@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<!--
+  만원 구장 (Steam판) 소개. 글과 그림은 D:\3_fullhouse_pc\docs\steam (10_store_text.md, art/)에서 왔다.
+  Steam 상점 페이지가 열리면 .soon 두 곳을 상점 버튼으로 바꾼다.
+  화면 글자에 하이픈, 줄표를 쓰지 않는다.
+-->
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>만원 구장: 야구장을 짓는 PC 게임</title>
+<meta name="description" content="빈 땅에 길을 내고, 외야 담장을 직접 그리고, 손님 3,000명이 꽉 들어찬 야구장을 만드는 도트 경영 게임. Steam 출시 준비 중.">
+<meta property="og:title" content="만원 구장">
+<meta property="og:description" content="빈 땅에서 시작해 손님 3,000명이 꽉 들어찬 야구장을 만드는 도트 경영 게임.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://thefield.ai.kr/fullhouse/">
+<meta property="og:image" content="https://thefield.ai.kr/fullhouse/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0C1A3E">
+<link rel="canonical" href="https://thefield.ai.kr/fullhouse/">
+<link rel="icon" href="/logo_full.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/galmuri/dist/galmuri.css">
+<style>
+  :root {
+    --night: #0C1A3E; --wall: #17306E; --cream: #FBF0D6; --soft: #C3CBE4; --gold: #FFD84F;
+    --sans: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    --dot: Galmuri11, var(--sans);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: var(--sans); background: var(--night); color: var(--cream); line-height: 1.65;
+    word-break: keep-all; overflow-wrap: anywhere;
+  }
+  a { color: inherit; }
+  img, video { display: block; max-width: 100%; height: auto; }
+  .in { max-width: 1120px; margin: 0 auto; padding-inline: 24px; }
+
+  .hero { position: relative; background: url(hero.png) 50% 30% / cover; image-rendering: pixelated; }
+  .hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(0deg, var(--night), transparent 60%); }
+  .hero .in { position: relative; z-index: 1; display: flex; flex-direction: column; justify-content: space-between; align-items: flex-start; min-height: min(78vh, 640px); padding-top: 20px; padding-bottom: 28px; }
+  .home { padding: 8px 12px; background: var(--night); }
+  .home img { height: 16px; width: auto; }
+  h1 img { width: min(560px, 82vw); }
+
+  .lead { padding-top: 12px; padding-bottom: 56px; }
+  .lead p { max-width: 34em; font-size: clamp(17px, 1.9vw, 21px); }
+  .soon { display: inline-block; margin-top: 24px; padding: 12px 18px; font: 700 16px/1.4 var(--dot); color: #2B1D14; background: var(--gold); box-shadow: 4px 4px 0 #2B1D14; }
+
+  .film { width: 100%; aspect-ratio: 16 / 9; background: #000; }
+
+  .parts { display: grid; grid-template-columns: 1fr 1fr; gap: 56px 32px; padding-top: 72px; padding-bottom: 80px; }
+  .parts img { width: 100%; border: 4px solid #2B1D14; }
+  h2 { margin: 20px 0 8px; font: 700 22px/1.4 var(--dot); color: var(--gold); }
+  .parts p { color: var(--soft); }
+
+  .end { background: var(--wall); }
+  .end .in { padding-top: 44px; padding-bottom: 48px; }
+  .end h2 { margin-top: 0; }
+
+  footer { padding: 32px 0 48px; font-size: 14px; color: var(--soft); }
+  a:focus-visible, video:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+  @media (max-width: 720px) {
+    .in { padding-inline: 20px; }
+    .hero .in { min-height: 380px; padding-top: 16px; }
+    .hero { background-position: 50% 20%; }
+    .parts { grid-template-columns: 1fr; gap: 44px; padding-top: 52px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="in">
+    <a class="home" href="/" aria-label="더필드 홈"><img src="/logo_text.png" alt="THE FIELD"></a>
+    <h1><img src="logo.png" alt="만원 구장" width="1280" height="352"></h1>
+  </div>
+</header>
+
+<main>
+  <div class="in lead">
+    <p>빈 땅에 길을 내고, 외야 담장을 직접 그리고, 관중석을 세워요.<br>손님 3,000명이 꽉 들어차면 세계 지도에 불이 하나 켜져요.</p>
+    <span class="soon">Steam 출시 준비 중</span>
+  </div>
+
+  <div class="in">
+    <video class="film" src="media/trailer.mp4" poster="media/close.png" controls playsinline preload="none" aria-label="만원 구장 예고 영상"></video>
+  </div>
+
+  <div class="in parts">
+    <section>
+      <img src="media/wall.png" alt="외야 담장을 그리는 화면" width="1920" height="1080" loading="lazy">
+      <h2>담장은 내가 그려요</h2>
+      <p>마우스를 누른 채로 쓸면 외야 담장이 따라와요.<br>담장을 당기면 떨어진 공이 홈런이 되지만, 상대 팀에게도 좋아요.</p>
+    </section>
+    <section>
+      <img src="media/close.png" alt="관중이 가득 찬 야구장" width="1920" height="1080" loading="lazy">
+      <h2>손님 3,000명이 한 화면에</h2>
+      <p>사람마다 오는 길, 앉는 자리, 투덜대는 이유가 달라요.<br>불만이 많은 곳은 지도로 한눈에 보여요.</p>
+    </section>
+    <section>
+      <img src="media/kid.png" alt="팀에 들어온 아이가 뛰는 밤 경기" width="1920" height="1080" loading="lazy">
+      <h2>꼬마에서 주전까지</h2>
+      <p>개막전 홈런공을 주운 아이가 다시 놀러 와요.<br>이름을 지어 주면 꼬마 야구단과 2군을 거쳐 우리 팀에 들어와요.</p>
+    </section>
+    <section>
+      <img src="media/world.png" alt="구장마다 불이 켜진 세계 지도" width="1920" height="1080" loading="lazy">
+      <h2>남극에도, 달에도 구장을</h2>
+      <p>만원을 채우면 새 땅을 살 수 있어요.<br>사하라, 바닷속, 화성까지 땅마다 짓는 법이 달라요.</p>
+    </section>
+  </div>
+
+  <div class="end">
+    <div class="in">
+      <h2>Steam에서 만나요</h2>
+      <p>Windows PC에서 하는 게임이고 한국어, 영어, 일본어로 할 수 있어요.<br>상점 페이지가 열리면 이 자리에 링크를 걸게요.</p>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="in">
+    <a href="mailto:contact@thefield.ai.kr">contact@thefield.ai.kr</a> · © 2026 <a href="/">더필드</a>
+  </div>
+</footer>
+
+</body>
+</html>
