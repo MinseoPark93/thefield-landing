@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <!--
   thefield.ai.kr 첫 화면: 짧은 소개와 앱 메뉴.
-  앱마다 폴더가 하나다: /thefield/ (THE FIELD), /hof/ (명예의 전당까지), /fullhouse/ (만원 구장, Steam판).
+  제품별 경로는 /thefield/, /hof/, /fullhouse/, /motion/이다.
   새 앱을 넣을 때: 폴더를 만들고, 위 메뉴와 아래 띠에 한 줄씩, sitemap.xml에 주소를 더한다.
   main에 올리면 GitHub Pages가 바로 내보낸다.
 -->
@@ -11,9 +11,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>더필드: 야구 앱을 만드는 회사</title>
 <meta name="naver-site-verification" content="740e8e1c17970fab49ba5e69380d041a99581556" />
-<meta name="description" content="더필드는 야구 기록 앱 THE FIELD와 야구 게임 명예의 전당까지, 만원 구장을 만드는 회사입니다.">
+<meta name="description" content="더필드는 야구 기록 앱 THE FIELD와 야구 게임 명예의 전당까지, 만원 구장을 만들어요. 야구 자세 분석 앱 The Field Motion도 출시를 준비하고 있어요.">
 <meta property="og:title" content="더필드: 야구 앱을 만드는 회사">
-<meta property="og:description" content="야구 기록 앱 THE FIELD, 야구 게임 명예의 전당까지, 만원 구장.">
+<meta property="og:description" content="야구 기록 앱 THE FIELD, 야구 게임 명예의 전당까지와 만원 구장, 출시 준비 중인 야구 자세 분석 앱 The Field Motion을 소개해요.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://thefield.ai.kr/">
 <meta property="og:image" content="https://thefield.ai.kr/logo_full.png">
@@ -66,6 +66,9 @@
   .house { --bg: #0C2050; --key: #FFD84F; --art: url(fullhouse/hero.png); --at: 50% 40%; }
   .house .art { width: 100%; image-rendering: pixelated; }
   .house .art::after { background: linear-gradient(90deg, var(--bg) 22%, transparent 66%); }
+  .motion { --bg: #041326; --key: #58F5B1; --art: url(motion/pitcher.png); }
+  .motion .art { background-size: 168% auto; background-position: right top; background-repeat: no-repeat; }
+  .motion .where { color: var(--key); }
 
   a:focus-visible { outline: 3px solid var(--green); outline-offset: 3px; }
   .app:focus-visible { outline: 4px solid var(--key); outline-offset: -4px; }
@@ -104,6 +107,7 @@
       <li><a href="/thefield/">THE FIELD</a></li>
       <li><a href="/hof/">명예의 전당까지</a></li>
       <li><a href="/fullhouse/">만원 구장</a></li>
+      <li><a href="/motion/">The Field Motion</a></li>
     </ul>
   </nav>
 </header>
@@ -111,7 +115,7 @@
 <main>
   <div class="in intro">
     <h1>야구를 좋아해서<br>야구 앱을 만들어요</h1>
-    <p>더필드는 야구 기록 앱과 야구 게임을 만드는 회사예요.</p>
+    <p>더필드는 야구 기록 앱과 야구 게임을 만들어요. 야구 자세 분석 앱도 준비하고 있어요.</p>
   </div>
 
   <a class="app record" href="/thefield/">
@@ -141,6 +145,16 @@
       <p>빈 땅에서 시작해 손님 3,000명이 꽉 들어찬 야구장을 만드는 PC 게임</p>
       <p class="where">Steam 출시 준비 중</p>
       <span class="go">만원 구장 보기</span>
+    </div>
+  </a>
+
+  <a class="app motion" href="/motion/">
+    <div class="art"></div>
+    <div class="in">
+      <h2>The Field Motion</h2>
+      <p>폰으로 찍은 투구와 타격 영상에서 타이밍과 관절 각도를 확인하는 앱</p>
+      <p class="where">출시 준비 중</p>
+      <span class="go">The Field Motion 보기</span>
     </div>
   </a>
 </main>
